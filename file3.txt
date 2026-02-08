@@ -1,2 +1,3 @@
 Third file for testing purposes.
 Lorem ipsum dolor sit amet.
+Implemented caching mechanism for better response times.
